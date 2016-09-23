@@ -1,0 +1,1 @@
+![Herencia:](https://abialeba.files.wordpress.com/2012/11/ejemplo-diagrama-de-clases-herencia1.jpg)
